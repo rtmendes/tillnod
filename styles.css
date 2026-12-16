@@ -72,3 +72,6 @@ header.top button.menu-btn{color:#fff;border-color:#6ff0c8}
 .card .photo{margin:0 0 12px;border-radius:10px}
 .card{border-width:1px;box-shadow:0 6px 18px rgba(4,10,18,.10)}
 @media print{.banner,.photo{display:none!important}header.top,footer,.no-print,nav{display:none!important}body{background:#fff;color:#000}.card,.tool,.scroll{border-color:#999}table{min-width:0}}
+dl.meta{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));grid-gap:12px;gap:12px;background:var(--card);border:1px solid var(--line);border-left:5px solid var(--brand);border-radius:var(--r);padding:16px;margin:20px 0 0}
+dl.meta dt{font-size:.74rem;text-transform:uppercase;letter-spacing:.06em;color:var(--mute);font-weight:700}
+dl.meta dd{margin:2px 0 0;line-height:1.4}

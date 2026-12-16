@@ -27,6 +27,7 @@
 <main id="main">
 <section class="banner"><img class="" src="../../img/data.jpg" alt="" width="1536" height="1024"><div class="wrap narrow"><p class="eyebrow">Data and engineering - article 31 of 50</p>
 <h1>The four-layer agent commerce database: catalog, intent, cart, audit</h1></div></section>
+<div class="wrap narrow"><dl class="meta"><div><dt>Read time</dt><dd>5 min</dd></div><div><dt>Who it is for</dt><dd>Data engineers</dd></div><div><dt>Pain point</dt><dd><strong>Scattered records</strong></dd></div><div><dt>Main solution</dt><dd>Separate catalog, intent, cart and audit layers</dd></div></dl></div>
 <article class="wrap narrow">
 <h2>How should I store what an agent saw, what the shopper approved and what we shipped?</h2>
 <div class="answer"><p>Give catalog facts, shopper intent, cart decisions and audit events separate jobs. In our proposed design, stable references connect them so support can reconstruct an order even after the catalog changes.</p></div>

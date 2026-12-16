@@ -27,6 +27,7 @@
 <main id="main">
 <section class="banner"><img class="" src="../../img/data.jpg" alt="" width="1536" height="1024"><div class="wrap narrow"><p class="eyebrow">Data and engineering - article 40 of 50</p>
 <h1>Idempotent checkout: surviving agent retries without double charges</h1></div></section>
+<div class="wrap narrow"><dl class="meta"><div><dt>Read time</dt><dd>5 min</dd></div><div><dt>Who it is for</dt><dd>Payments engineers</dd></div><div><dt>Pain point</dt><dd><strong>Double charges</strong></dd></div><div><dt>Main solution</dt><dd>Use one idempotency key and save progress first</dd></div></dl></div>
 <article class="wrap narrow">
 <h2>How do I let an agent retry checkout after a timeout without charging the shopper twice?</h2>
 <div class="answer"><p>Give each intended purchase a stable idempotency key and save its progress before sending a payment request. A retry should recover that purchase or report its pending state while your store resolves any uncertain payment outcome.</p></div>

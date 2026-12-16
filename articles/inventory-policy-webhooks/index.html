@@ -27,6 +27,7 @@
 <main id="main">
 <section class="banner"><img class="" src="../../img/data.jpg" alt="" width="1536" height="1024"><div class="wrap narrow"><p class="eyebrow">Data and engineering - article 36 of 50</p>
 <h1>Keeping inventory and policy data in sync with webhooks</h1></div></section>
+<div class="wrap narrow"><dl class="meta"><div><dt>Read time</dt><dd>5 min</dd></div><div><dt>Who it is for</dt><dd>Commerce developers</dd></div><div><dt>Pain point</dt><dd><strong>Stale inventory</strong></dd></div><div><dt>Main solution</dt><dd>Treat webhooks as signals and verify at the source</dd></div></dl></div>
 <article class="wrap narrow">
 <h2>How do I keep an agent from quoting old stock or return terms when webhooks arrive late?</h2>
 <div class="answer"><p>Use webhooks to signal changes, then check each update against the source that owns the data. Our proposal tracks inventory and policy freshness separately and rechecks both before an order proceeds.</p></div>

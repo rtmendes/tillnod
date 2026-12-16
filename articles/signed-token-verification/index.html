@@ -27,6 +27,7 @@
 <main id="main">
 <section class="banner"><img class="" src="../../img/data.jpg" alt="" width="1536" height="1024"><div class="wrap narrow"><p class="eyebrow">Data and engineering - article 38 of 50</p>
 <h1>Verifying signed tokens quickly and safely</h1></div></section>
+<div class="wrap narrow"><dl class="meta"><div><dt>Read time</dt><dd>5 min</dd></div><div><dt>Who it is for</dt><dd>Backend developers</dd></div><div><dt>Pain point</dt><dd><strong>Token checks</strong></dd></div><div><dt>Main solution</dt><dd>Cache trusted keys and verify issuer and purpose</dd></div></dl></div>
 <article class="wrap narrow">
 <h2>How can I verify an agent&#39;s signed token without slowing every checkout?</h2>
 <div class="answer"><p>Reuse trusted public keys locally and verify each incoming token against the rules for its issuer and purpose. Keep the cart comparison separate so a valid signature never substitutes for a check of the actual purchase.</p></div>

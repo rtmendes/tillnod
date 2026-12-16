@@ -27,6 +27,7 @@
 <main id="main">
 <section class="banner"><img class="" src="../../img/data.jpg" alt="" width="1536" height="1024"><div class="wrap narrow"><p class="eyebrow">Data and engineering - article 32 of 50</p>
 <h1>Stopping two agents from spending the same budget</h1></div></section>
+<div class="wrap narrow"><dl class="meta"><div><dt>Read time</dt><dd>5 min</dd></div><div><dt>Who it is for</dt><dd>Platform engineers</dd></div><div><dt>Pain point</dt><dd><strong>Double spending</strong></dd></div><div><dt>Main solution</dt><dd>Reserve against one shared budget before payment</dd></div></dl></div>
 <article class="wrap narrow">
 <h2>How do I keep two shopping agents from spending the same approved budget at once?</h2>
 <div class="answer"><p>Reserve funds against one shared budget before either agent proceeds to payment. Our proposal puts the balance check and the reservation in the same database transaction so competing requests take turns.</p></div>
