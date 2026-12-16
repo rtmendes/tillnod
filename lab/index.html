@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Approval lab | Tillnod</title>
+<meta name="description" content="A browser demo of five pre-payment checks on an agent order, with a hash-linked decision log.">
+<meta property="og:title" content="Approval lab">
+<meta property="og:description" content="A browser demo of five pre-payment checks on an agent order, with a hash-linked decision log.">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://rtmendes.github.io/tillnod/lab/">
+<meta property="og:url" content="https://rtmendes.github.io/tillnod/lab/">
+
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../styles.css">
+<script>document.documentElement.className='js'</script>
+
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+<a class="logo" href="../index.html">Tillnod</a>
+<button type="button" class="btn alt menu-btn" aria-expanded="false">Menu</button>
+<nav class="main" aria-label="Main"><a href="../articles/index.html">Research</a><a href="../lab/index.html" aria-current="page">Lab</a><a href="../readiness/index.html">Readiness check</a><a href="../benchmark/index.html">Benchmark</a><a href="../shows/index.html">Shows</a><a href="../playbook/index.html">Playbook</a><a href="../sponsors/index.html">Sponsors</a></nav>
+</div></header>
+<main id="main">
+<div class="wrap narrow"><h1>Approval lab</h1><img class="photo" src="../img/intent.jpg" alt="A hand approving a purchase with a fingerprint on a phone" width="1536" height="1024" loading="lazy">
+<p class="lede">A teaching demo that runs entirely in your browser. It is not connected to any payment network, store or token.</p>
+<div data-lab><form class="tool">
+<h2>Shopper's approval</h2><label>Spend cap in dollars<input type="number" name="cap" value="100" min="1" step="1"></label><label><input type="checkbox" name="allowRecurring"> Recurring charges approved</label>
+<h2>What the agent sends</h2><label>Order total in dollars<input type="number" name="total" value="80" min="1" step="0.01"></label>
+<label>Store<select name="merchant"><option value="juniper-pine">Juniper &amp; Pine (approved)</option><option value="other-store">A different store</option></select></label>
+<label>Store's current return terms<textarea name="terms" rows="2">Personalized items are final sale. Other items: 30-day returns.</textarea></label>
+<label>Terms the agent saw<textarea name="seen" rows="2">Personalized items are final sale. Other items: 30-day returns.</textarea></label>
+<label><input type="checkbox" name="recurring"> Item renews automatically</label><label><input type="checkbox" name="expired"> Approval has expired</label>
+<p><button class="btn" type="submit">Decide</button></p></form>
+<div data-out role="status" aria-live="polite"></div>
+<h2>Decision log</h2><p>Each record includes the previous record's hash, so an edit to an earlier entry can be detected. It is stored only on this device.</p><div data-log></div>
+<p class="row"><button type="button" class="btn alt" data-export>Export JSON</button><button type="button" class="btn alt" data-reset>Clear log</button></p></div></div>
+</main>
+<footer><div class="wrap">
+<p><a href="../start/index.html">Where to start</a><a href="../plans/monitor/index.html">Monitor plan</a><a href="../plans/setup/index.html">Setup service</a><a href="../guests/index.html">Be a guest</a><a href="../about/index.html">About</a><a href="../sources/index.html">Sources</a><a href="../disclosure/index.html">Editorial and disclosure</a><a href="../privacy/index.html">Privacy</a></p>
+<p>Tillnod is independent. It is not affiliated with, endorsed by or sponsored by American Express, Visa, Mastercard, Stripe, Google, OpenAI or any other company named here. Trademarks belong to their owners. Educational information, not legal or financial advice.</p>
+</div></footer>
+<script>window.SITE={"formEndpoint":"","contactEmail":""}</script>
+<script src="../app.js"></script>
+</body>
+</html>
